@@ -1,0 +1,73 @@
+{
+  "app": {
+    "title": "WATTOUAT",
+    "subtitle": "Comparez le coût réel : Électrique vs Thermique",
+    "description": "Découvrez combien vous économisez (ou non) en passant à l'électrique"
+  },
+  "vehicles": {
+    "selectModel": "Choisir un modèle",
+    "thermal": "Thermique",
+    "electric": "Électrique",
+    "vs": "VS",
+    "vehicleA": "Véhicule A",
+    "vehicleB": "Véhicule B"
+  },
+  "params": {
+    "vehicleParams": "Paramètres du véhicule",
+    "sharedParams": "Paramètres communs",
+    "fuelParams": "Carburant",
+    "electricParams": "Recharge électrique",
+    "kmPerYear": "Kilomètres par an",
+    "fuelPrice": "Prix de l'essence",
+    "purchasePrice": "Prix d'achat",
+    "consumption": "Consommation",
+    "projectionYears": "Durée de projection",
+    "homeChargingPercent": "Recharge à domicile",
+    "homePeakPrice": "Prix kWh heures pleines",
+    "homeOffPeakPrice": "Prix kWh heures creuses",
+    "offPeakPercent": "Recharge en heures creuses",
+    "publicChargingPrice": "Prix kWh borne publique"
+  },
+  "results": {
+    "title": "Résultats",
+    "costPer100km": "Coût / 100 km",
+    "annualCost": "Coût annuel énergie",
+    "totalCost": "Coût total sur {years} ans",
+    "breakEven": "Rentabilisation",
+    "breakEvenResult": "{years} ans et {months} mois",
+    "savingsAt": "Économies sur {years} ans",
+    "range": "Autonomie",
+    "savingsPositive": "{name} économise {amount} € par rapport à {other}",
+    "savingsNegative": "{name} coûte {amount} € de plus que {other}",
+    "neverBreakEven": "Le surcoût n'est jamais rentabilisé",
+    "alreadyCheaper": "Déjà moins cher à l'achat et à l'usage",
+    "breakEvenExplain": "{name} rentabilise son surcoût en {years} ans et {months} mois"
+  },
+  "units": {
+    "km": "km",
+    "lPer100km": "L/100km",
+    "kwhPer100km": "kWh/100km",
+    "euroPerL": "€/L",
+    "euroPerKwh": "€/kWh",
+    "euro": "€",
+    "years": "ans",
+    "months": "mois",
+    "percent": "%"
+  },
+  "ui": {
+    "share": "Partager",
+    "linkCopied": "Lien copié !",
+    "reset": "Réinitialiser",
+    "language": "Langue"
+  },
+  "nav": {
+    "comparator": "Comparateur",
+    "speedway": "Speedway"
+  },
+  "speedway": {
+    "title": "SPEEDWAY",
+    "subtitle": "La piste de vitesse",
+    "description": "Bientôt disponible — restez branchés !",
+    "selectBoth": "Sélectionnez deux véhicules pour lancer la course"
+  }
+}

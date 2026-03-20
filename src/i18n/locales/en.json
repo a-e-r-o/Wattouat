@@ -1,0 +1,73 @@
+{
+  "app": {
+    "title": "WATTOUAT",
+    "subtitle": "Compare the real cost: Electric vs ICE",
+    "description": "Find out how much you save (or don't) by going electric"
+  },
+  "vehicles": {
+    "selectModel": "Choose a model",
+    "thermal": "ICE (Gasoline)",
+    "electric": "Electric",
+    "vs": "VS",
+    "vehicleA": "Vehicle A",
+    "vehicleB": "Vehicle B"
+  },
+  "params": {
+    "vehicleParams": "Vehicle parameters",
+    "sharedParams": "Shared parameters",
+    "fuelParams": "Fuel",
+    "electricParams": "Electric charging",
+    "kmPerYear": "Kilometers per year",
+    "fuelPrice": "Gasoline price",
+    "purchasePrice": "Purchase price",
+    "consumption": "Consumption",
+    "projectionYears": "Projection period",
+    "homeChargingPercent": "Home charging",
+    "homePeakPrice": "Peak price (kWh)",
+    "homeOffPeakPrice": "Off-peak price (kWh)",
+    "offPeakPercent": "Off-peak charging",
+    "publicChargingPrice": "Public charger price (kWh)"
+  },
+  "results": {
+    "title": "Results",
+    "costPer100km": "Cost / 100 km",
+    "annualCost": "Annual energy cost",
+    "totalCost": "Total cost over {years} yrs",
+    "breakEven": "Break-even",
+    "breakEvenResult": "{years} yr and {months} mo",
+    "savingsAt": "Savings over {years} yrs",
+    "range": "Range",
+    "savingsPositive": "{name} saves {amount} € compared to {other}",
+    "savingsNegative": "{name} costs {amount} € more than {other}",
+    "neverBreakEven": "The extra cost is never recouped",
+    "alreadyCheaper": "Already cheaper to buy and run",
+    "breakEvenExplain": "{name} recoups its extra cost in {years} yr and {months} mo"
+  },
+  "units": {
+    "km": "km",
+    "lPer100km": "L/100km",
+    "kwhPer100km": "kWh/100km",
+    "euroPerL": "€/L",
+    "euroPerKwh": "€/kWh",
+    "euro": "€",
+    "years": "yrs",
+    "months": "mo",
+    "percent": "%"
+  },
+  "ui": {
+    "share": "Share",
+    "linkCopied": "Link copied!",
+    "reset": "Reset",
+    "language": "Language"
+  },
+  "nav": {
+    "comparator": "Comparator",
+    "speedway": "Speedway"
+  },
+  "speedway": {
+    "title": "SPEEDWAY",
+    "subtitle": "The speed track",
+    "description": "Coming soon — stay tuned!",
+    "selectBoth": "Select two vehicles to start the race"
+  }
+}
